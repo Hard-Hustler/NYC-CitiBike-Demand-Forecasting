@@ -62,7 +62,7 @@ Exploratory data analysis (EDA) played a pivotal role in this study as it provid
 
 + Hourly Patterns: Ride counts exhibited distinct patterns based on the hour of the day. Increased ride activity was observed during early morning and evening hours, corresponding to office commute times. This finding indicated a substantial user base consisting of daily office goers.
 <p align="center">
-<img src="https://github.com/Hard-Hustler/NYC-CitiBike-Demand-Forecasting/blob/main/mages/hourofday-effect.png" width="500" height="200"/>
+<img src="https://github.com/Hard-Hustler/NYC-CitiBike-Demand-Forecasting/blob/main/images/hourofday-effect.png" width="500" height="200"/>
 </p>
 
 + Holiday Impact: Holidays had a notable impact on ride counts, with a decline observed during these periods. In the are plot below, significant dips in bike usage were observed on specific dates, including Thanksgiving (Nov 25, 2021), Christmas Day (Dec 25, 2021), a snowstorm (Jan 29, 2022), President's Day (Feb 21, 2022), Easter (Apr 17), and Independence Day (Jul 4). These events and holidays contributed to reduced bike activity, indicating the influence of such occasions on Citi Bikes' usage.
